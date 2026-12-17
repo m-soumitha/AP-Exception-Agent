@@ -1,0 +1,9 @@
+vendor_id,vendor_name,payment_terms,fuel_surcharge_allowed,max_surcharge_percent,preferred_currency
+V001,Northwind Logistics,Net 30,Yes,10,USD
+V002,BluePeak Technologies,Net 45,No,0,USD
+V003,Vertex Office Supplies,Net 30,No,0,USD
+V004,GreenRoute Transport,Net 30,Yes,8,USD
+V005,CloudNova Systems,Net 60,No,0,USD
+V006,Metro Industrial Parts,Net 30,No,0,USD
+V007,Silverline Consulting,Net 45,No,0,USD
+V008,Atlas Freight Services,Net 30,Yes,12,USD

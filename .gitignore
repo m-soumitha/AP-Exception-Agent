@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Generated files
+data/exception_report.csv
+
+# VS Code settings
+.vscode/

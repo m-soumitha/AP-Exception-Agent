@@ -1,0 +1,21 @@
+invoice_id,vendor,agent_decision,human_decision,human_reason,invoice_amount,po_amount,vendor_id,vendor_name,decision,reason,decision_date
+INV001,Northwind Logistics,APPROVE,APPROVE,Within vendor surcharge allowance,10800,10000.0,,,,,
+INV002,Northwind Logistics,APPROVE,APPROVE,This vendor has a 10% fuel surcharge clause.,10900,10000.0,,,,,
+INV003,BluePeak Technologies,ESCALATE,ESCALATE,BluePeak Technologies does not have an approved surcharge clause. The 10% price increase needs clarification.,5500,5000.0,,,,,
+INV004,Vertex Office Supplies,APPROVE,APPROVE,"The invoice amount exactly matches the purchase order, so it can be approved.",2500,2500.0,,,,,
+INV005,GreenRoute Transport,APPROVE,APPROVE,"GreenRoute Transport allows an 8% fuel surcharge, and this invoice falls within the permitted limit.",8640,8000.0,,,,,
+INV006,CloudNova Systems,APPROVE,APPROVE,"The invoice matches the purchase order amount, and the cloud services charge is consistent with the agreed contract.",12000,12000.0,,,,,
+INV007,Metro Industrial Parts,ESCALATE,ESCALATE,The invoice is slightly higher than the purchase order. The vendor must provide a revised invoice or explanation.,4600,4500.0,,,,,
+INV008,Silverline Consulting,APPROVE,APPROVE,"The consulting invoice matches the purchase order, and the services are within the agreed scope.",6000,6000.0,,,,,
+INV009,Atlas Freight Services,APPROVE,APPROVE,"Atlas Freight Services allows fuel surcharges up to 12%, so the 12% variance is within its contractual limit.",10080,9000.0,,,,,
+INV010,BluePeak Technologies,APPROVE,APPROVE,This is a software renewal with an amount matching the purchase order. No discrepancy was detected.,5000,5000.0,,,,,
+INV001,,,,,10800,,V001,Northwind Logistics,APPROVE,"Northwind Logistics allows fuel surcharges up to 10%. This invoice has an 8% variance, which is within the approved vendor policy.",2026-12-17T18:36:35.402672
+INV002,,,,,10900,,V001,Northwind Logistics,APPROVE,"Northwind Logistics allows fuel surcharges up to 10%. This invoice has a 9% variance, which is within the approved vendor policy.",2026-12-17T18:36:55.014382
+INV003,,,,,5500,,V002,BluePeak Technologies,ESCALATE,BluePeak Technologies does not allow fuel surcharges. This invoice has a 10% variance and requires human clarification.,2026-12-17T18:37:16.612713
+INV004,,,,,2500,,V003,Vertex Office Supplies,APPROVE,The invoice amount exactly matches the purchase order. No discrepancy was found.,2026-12-17T18:37:36.705119
+INV005,,,,,8640,,V004,GreenRoute Transport,APPROVE,"GreenRoute Transport allows fuel surcharges up to 8%. This invoice has an 8% variance, which is within the approved vendor policy.",2026-12-17T18:38:09.882382
+INV006,,,,,12000,,V005,CloudNova Systems,APPROVE,The invoice amount exactly matches the purchase order. The cloud services invoice is valid.,2026-12-17T18:38:21.185598
+INV007,,,,,4600,,V006,Metro Industrial Parts,ESCALATE,The invoice amount is slightly higher than the purchase order. The vendor must explain the discrepancy before approval.,2026-12-17T18:38:33.358645
+INV008,,,,,6000,,V007,Silverline Consulting,APPROVE,The invoice amount matches the purchase order and the consulting services scope.,2026-12-17T18:38:46.929969
+INV009,,,,,10080,,V008,Atlas Freight Services,APPROVE,"Atlas Freight Services allows fuel surcharges up to 12%. This invoice has a 12% variance, which is within the approved vendor policy.",2026-12-17T18:38:55.583404
+INV010,,,,,5000,,V002,BluePeak Technologies,APPROVE,The invoice amount exactly matches the purchase order. No discrepancy was found.,2026-12-17T18:39:06.691559

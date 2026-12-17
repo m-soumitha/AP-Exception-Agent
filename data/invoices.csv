@@ -1,0 +1,11 @@
+invoice_id,vendor_id,po_id,invoice_amount,invoice_date,description
+INV001,V001,PO1001,10800,2026-10-03,Fuel surcharge included
+INV002,V001,PO1001,10900,2026-10-05,Transport services
+INV003,V002,PO1002,5500,2026-10-06,Software license
+INV004,V003,PO1003,2500,2026-10-07,Office supplies
+INV005,V004,PO1004,8640,2026-10-08,Transport with surcharge
+INV006,V005,PO1005,12000,2026-10-09,Cloud services
+INV007,V006,PO1006,4600,2026-10-10,Industrial parts
+INV008,V007,PO1007,6000,2026-10-11,Consulting services
+INV009,V008,PO1008,10080,2026-10-12,Fuel surcharge included
+INV010,V002,PO1002,5000,2026-10-13,Software renewal
